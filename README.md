@@ -39,5 +39,4 @@ Tes logika stok: `php tes.php`
 ## Catatan
 
 - Pembayaran dicek manual lewat mutasi e-wallet.
-- Proyek ini dibuat untuk belajar dan portofolio, dengan bantuan AI.
-- Tidak berafiliasi dengan Roblox Corporation. Penjualan Robux atau item dengan uang asli di luar jalur resmi melanggar aturan Roblox.
+- Proyek ini dibuat untuk belajar dan portofolio
