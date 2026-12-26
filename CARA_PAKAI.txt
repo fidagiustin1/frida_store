@@ -1,0 +1,5 @@
+Database BARU: import database.sql. Database LAMA: import update.sql (sekali saja).
+Folder ke C:\xampp\htdocs\frida_store, Start Apache dan MySQL.
+Admin: http://localhost/frida_store/admin/
+Di admin: upload QRIS, simpan link private server, lalu untuk tiap item isi harga, stok,
+upload gambar, centang "Tampilkan", Simpan.
